@@ -1,0 +1,38 @@
+/* Authentication Components Styles */
+
+/* Error Message */
+.error-message {
+  color: #dc3545;
+  background-color: #f8d7da;
+  border: 0.0625rem solid #f5c6cb;
+  border-radius: 0.25rem;
+  padding: 0.625rem;
+  margin: 0.625rem 0;
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+/* Success Message */
+.success-message {
+  color: #155724;
+  background-color: #d4edda;
+  border: 0.0625rem solid #c3e6cb;
+  border-radius: 0.25rem;
+  padding: 0.625rem;
+  margin: 0.625rem 0;
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+/* Button States */
+.login-btn:disabled,
+.signup-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Input Field States */
+.input-field:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}

@@ -1,0 +1,358 @@
+/* Auth Forms Styling */
+.login-container,
+.signup-container {
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+  padding: 1.25rem;
+  font-family: 'Arial', sans-serif;
+}
+
+.login-card,
+.signup-card {
+  width: 100%;
+  max-width: 25rem;
+  background: #ffffff;
+  border-radius: 1.25rem;
+  padding: 1.875rem 1.5625rem;
+  box-shadow: 0 0.25rem 1.25rem rgba(0, 0, 0, 0.1);
+  position: relative;
+  border-top: 0.25rem solid #02225b;
+}
+
+/* Back Arrow */
+.back-arrow {
+  position: absolute;
+  top: 1.25rem;
+  left: 1.25rem;
+  cursor: pointer;
+  color: #000000;
+  font-size: 1.125rem;
+  transition: color 0.3s ease;
+}
+
+.back-arrow:hover {
+  color: #069285;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  margin-bottom: 1.875rem;
+  margin-top: 1.25rem;
+}
+
+.title {
+  font-size: 1.75rem;
+  font-weight: bold;
+  color: #02225b;
+  margin: 0 0 0.5rem 0;
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: #000000;
+  margin: 0;
+  opacity: 0.8;
+}
+
+/* Form */
+.login-form,
+.signup-form {
+  margin-bottom: 1.5625rem;
+}
+
+/* Input Groups */
+.input-group {
+  position: relative;
+  margin-bottom: 1.25rem;
+}
+
+.input-field {
+  width: 100%;
+  padding: 0.9375rem 1.25rem;
+  border: 0.125rem solid #e0e0e0;
+  border-radius: 1.5625rem;
+  font-size: 1rem;
+  background: #ffffff;
+  color: #000000;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: #02225b;
+  box-shadow: 0 0 0 0.1875rem rgba(46, 125, 50, 0.1), 0 0 0 0.3125rem rgba(2, 34, 91, 0.08);
+}
+
+.input-field::placeholder {
+  color: #999999;
+}
+
+.input-field.valid {
+  border-color: #02225b;
+}
+
+/* Validation Icon */
+.validation-icon {
+  position: absolute;
+  right: 0.9375rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1.25rem;
+  height: 1.25rem;
+  background: #f9b104;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 0.625rem;
+}
+
+/* Password Toggle */
+.password-toggle {
+  position: absolute;
+  right: 0.9375rem;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #666666;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.password-toggle:hover {
+  color: #02225b;
+}
+
+/* Forgot Password */
+.forgot-password {
+  text-align: right;
+  margin-bottom: 1.5625rem;
+}
+
+.forgot-link {
+  color: #f9b104;
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.forgot-link:hover {
+  color: #f9b104;
+}
+
+/* Buttons */
+.login-btn,
+.signup-btn {
+  width: 100%;
+  padding: 0.9375rem;
+  background: #069285;
+  color: #ffffff;
+  border: none;
+  border-radius: 1.5625rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 1.5625rem;
+}
+
+.login-btn:hover,
+.signup-btn:hover {
+  background: #f9b104;
+  transform: translateY(-0.125rem);
+  box-shadow: 0 0.25rem 0.75rem rgba(46, 125, 50, 0.3), 0 0.375rem 1.25rem rgba(2, 34, 91, 0.25);
+}
+
+.login-btn:active,
+.signup-btn:active {
+  transform: translateY(0);
+}
+
+/* Separator */
+.separator {
+  position: relative;
+  text-align: center;
+  margin: 1.5625rem 0;
+}
+
+.separator::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 0.0625rem;
+  background: #e0e0e0;
+}
+
+.separator-text {
+  background: #ffffff;
+  padding: 0 0.9375rem;
+  color: #666666;
+  font-size: 0.875rem;
+  position: relative;
+  z-index: 1;
+}
+
+/* Social Buttons */
+.social-login,
+.social-signup {
+  display: flex;
+  gap: 0.9375rem;
+  margin-bottom: 1.5625rem;
+}
+
+.social-btn {
+  flex: 1;
+  padding: 0.75rem;
+  border: 0.125rem solid #f9b104;
+  border-radius: 1.5625rem;
+  background: #ffffff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.125rem;
+}
+
+.social-btn.facebook {
+  color: #1877F2;
+}
+
+.social-btn.google {
+  color: #DB4437;
+}
+
+.social-btn.apple {
+  color: #000000;
+}
+
+.social-btn:hover {
+  background: #f9b104;
+  color: #ffffff;
+  transform: translateY(-0.125rem);
+  box-shadow: 0 0.25rem 0.75rem rgba(255, 167, 38, 0.3);
+}
+
+/* Links */
+.signup-link,
+.login-link {
+  text-align: center;
+  font-size: 0.875rem;
+  color: #000000;
+}
+
+.signup-text,
+.login-text {
+  color: #000000;
+  text-decoration: underline;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.signup-text:hover,
+.login-text:hover {
+  color: #02225b;
+}
+
+.header .title {
+  color: #02225b;
+}
+
+/* Responsive Design */
+@media (max-width: 30rem) {
+  .login-card,
+  .signup-card {
+    padding: 1.25rem 0.9375rem;
+    margin: 0.625rem;
+  }
+  
+  .title {
+    font-size: 1.5rem;
+  }
+  
+  .subtitle {
+    font-size: 0.875rem;
+  }
+  
+  .input-field {
+    padding: 0.75rem 0.9375rem;
+    font-size: 0.875rem;
+  }
+  
+  .login-btn,
+  .signup-btn {
+    padding: 0.75rem;
+    font-size: 0.875rem;
+  }
+  
+  .social-btn {
+    padding: 0.625rem;
+    font-size: 1rem;
+  }
+}
+
+/* Animation for form appearance */
+.login-container,
+.signup-container {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(1.25rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(1.875rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Focus states for accessibility */
+.input-field:focus,
+.login-btn:focus,
+.signup-btn:focus,
+.social-btn:focus {
+  outline: 0.125rem solid #02225b;
+  outline-offset: 0.125rem;
+}
+
+/* Loading state for buttons */
+.login-btn:disabled,
+.signup-btn:disabled {
+  background: #cccccc;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Error states */
+.input-field.error {
+  border-color: #f44336;
+}
+
+.error-message {
+  color: #f44336;
+  font-size: 0.75rem;
+  margin-top: 0.3125rem;
+  margin-left: 0.9375rem;
+}
